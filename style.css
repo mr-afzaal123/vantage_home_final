@@ -75,3 +75,6 @@ details{border-bottom:1px solid var(--line)}details:first-of-type{border-top:1px
 .card h2{margin-bottom:.3rem}.card h2 a{color:var(--ink);text-decoration:none}.card h2 a::after{content:"";position:absolute;inset:0}.card:hover h2 a{text-decoration:underline}
 @media(max-width:480px){.hd .w{gap:.55rem}.logo{white-space:normal;width:min-content;line-height:1.02}.lang a{padding:.6rem .22rem}.cartl{font-size:.98rem}}
 @media(max-width:360px){.hd .w{gap:.35rem;width:calc(100% - 1.5rem)}.logo{font-size:1rem}.cartl,.mb,.lang a{font-size:.88rem}.mb{padding:0 .45rem}}
+/* Phones: small cookie bar that never covers the buy button */
+@media(max-width:860px){.ck{left:0;right:0;bottom:0;max-width:none;border-width:1px 0 0;border-radius:0;padding:.7rem 1.25rem;font-size:.92rem;line-height:1.4}.ck div{margin-top:.5rem}.haspd .ck{bottom:75px}}
+.ft a.wa{display:none}
