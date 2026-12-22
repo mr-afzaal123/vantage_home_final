@@ -9,7 +9,7 @@
      "value": "1"
     }
    ],
-   "destination": "/products/divan-bed-with-mattress.html",
+   "destination": "/divan-bed-with-mattress.html",
    "permanent": true
   },
   {
@@ -21,7 +21,7 @@
      "value": "1"
     }
    ],
-   "destination": "/nl/producten/divanbed-met-matras.html",
+   "destination": "/nl-divanbed-met-matras.html",
    "permanent": true
   },
   {
@@ -33,7 +33,7 @@
      "value": "1"
     }
    ],
-   "destination": "/fr/produits/lit-divan-avec-matelas.html",
+   "destination": "/fr-lit-divan-avec-matelas.html",
    "permanent": true
   },
   {
@@ -45,7 +45,7 @@
      "value": "2"
     }
    ],
-   "destination": "/products/panel-storage-bed.html",
+   "destination": "/panel-storage-bed.html",
    "permanent": true
   },
   {
@@ -57,7 +57,7 @@
      "value": "2"
     }
    ],
-   "destination": "/nl/producten/opbergbed-panel.html",
+   "destination": "/nl-opbergbed-panel.html",
    "permanent": true
   },
   {
@@ -69,7 +69,7 @@
      "value": "2"
     }
    ],
-   "destination": "/fr/produits/lit-coffre-panel.html",
+   "destination": "/fr-lit-coffre-panel.html",
    "permanent": true
   },
   {
@@ -81,7 +81,7 @@
      "value": "26"
     }
    ],
-   "destination": "/products/panel-line-bed-steel-legs.html",
+   "destination": "/panel-line-bed-steel-legs.html",
    "permanent": true
   },
   {
@@ -93,7 +93,7 @@
      "value": "26"
     }
    ],
-   "destination": "/nl/producten/opbergbed-panel-line.html",
+   "destination": "/nl-opbergbed-panel-line.html",
    "permanent": true
   },
   {
@@ -105,7 +105,7 @@
      "value": "26"
     }
    ],
-   "destination": "/fr/produits/lit-coffre-panel-line.html",
+   "destination": "/fr-lit-coffre-panel-line.html",
    "permanent": true
   },
   {
@@ -117,7 +117,7 @@
      "value": "3"
     }
    ],
-   "destination": "/products/sleigh-bed.html",
+   "destination": "/sleigh-bed.html",
    "permanent": true
   },
   {
@@ -129,7 +129,7 @@
      "value": "3"
     }
    ],
-   "destination": "/nl/producten/sleebed.html",
+   "destination": "/nl-sleebed.html",
    "permanent": true
   },
   {
@@ -141,7 +141,7 @@
      "value": "3"
     }
    ],
-   "destination": "/fr/produits/lit-traineau.html",
+   "destination": "/fr-lit-traineau.html",
    "permanent": true
   },
   {
@@ -153,7 +153,7 @@
      "value": "14"
     }
    ],
-   "destination": "/products/hilton-bed.html",
+   "destination": "/hilton-bed.html",
    "permanent": true
   },
   {
@@ -165,7 +165,7 @@
      "value": "14"
     }
    ],
-   "destination": "/nl/producten/bed-hilton.html",
+   "destination": "/nl-bed-hilton.html",
    "permanent": true
   },
   {
@@ -177,7 +177,7 @@
      "value": "14"
     }
    ],
-   "destination": "/fr/produits/lit-hilton.html",
+   "destination": "/fr-lit-hilton.html",
    "permanent": true
   },
   {
@@ -189,7 +189,7 @@
      "value": "25"
     }
    ],
-   "destination": "/products/florida-storage-bed.html",
+   "destination": "/florida-storage-bed.html",
    "permanent": true
   },
   {
@@ -201,7 +201,7 @@
      "value": "25"
     }
    ],
-   "destination": "/nl/producten/opbergbed-florida.html",
+   "destination": "/nl-opbergbed-florida.html",
    "permanent": true
   },
   {
@@ -213,7 +213,7 @@
      "value": "25"
     }
    ],
-   "destination": "/fr/produits/lit-coffre-florida.html",
+   "destination": "/fr-lit-coffre-florida.html",
    "permanent": true
   },
   {
@@ -225,7 +225,7 @@
      "value": "15"
     }
    ],
-   "destination": "/products/ambassador-bed-high-headboard.html",
+   "destination": "/ambassador-bed-high-headboard.html",
    "permanent": true
   },
   {
@@ -237,7 +237,7 @@
      "value": "15"
     }
    ],
-   "destination": "/nl/producten/bed-ambassador-hoog-hoofdbord.html",
+   "destination": "/nl-bed-ambassador-hoog-hoofdbord.html",
    "permanent": true
   },
   {
@@ -249,7 +249,7 @@
      "value": "15"
     }
    ],
-   "destination": "/fr/produits/lit-ambassador-tete-de-lit-haute.html",
+   "destination": "/fr-lit-ambassador-tete-de-lit-haute.html",
    "permanent": true
   },
   {
@@ -261,7 +261,7 @@
      "value": "4"
     }
    ],
-   "destination": "/products/ambassador-bed-high-headboard.html",
+   "destination": "/ambassador-bed-high-headboard.html",
    "permanent": true
   },
   {
@@ -273,7 +273,7 @@
      "value": "4"
     }
    ],
-   "destination": "/nl/producten/bed-ambassador-hoog-hoofdbord.html",
+   "destination": "/nl-bed-ambassador-hoog-hoofdbord.html",
    "permanent": true
   },
   {
@@ -285,7 +285,7 @@
      "value": "4"
     }
    ],
-   "destination": "/fr/produits/lit-ambassador-tete-de-lit-haute.html",
+   "destination": "/fr-lit-ambassador-tete-de-lit-haute.html",
    "permanent": true
   },
   {
@@ -297,7 +297,7 @@
      "value": "5"
     }
    ],
-   "destination": "/products/pocket-spring-mattress.html",
+   "destination": "/pocket-spring-mattress.html",
    "permanent": true
   },
   {
@@ -309,7 +309,7 @@
      "value": "5"
     }
    ],
-   "destination": "/nl/producten/pocketverenmatras.html",
+   "destination": "/nl-pocketverenmatras.html",
    "permanent": true
   },
   {
@@ -321,7 +321,7 @@
      "value": "5"
     }
    ],
-   "destination": "/fr/produits/matelas-ressorts-ensaches.html",
+   "destination": "/fr-matelas-ressorts-ensaches.html",
    "permanent": true
   },
   {
@@ -333,7 +333,7 @@
      "value": "6"
     }
    ],
-   "destination": "/products/turkish-pocket-spring-mattress.html",
+   "destination": "/turkish-pocket-spring-mattress.html",
    "permanent": true
   },
   {
@@ -345,7 +345,7 @@
      "value": "6"
     }
    ],
-   "destination": "/nl/producten/turks-pocketverenmatras.html",
+   "destination": "/nl-turks-pocketverenmatras.html",
    "permanent": true
   },
   {
@@ -357,7 +357,7 @@
      "value": "6"
     }
    ],
-   "destination": "/fr/produits/matelas-turc-ressorts-ensaches.html",
+   "destination": "/fr-matelas-turc-ressorts-ensaches.html",
    "permanent": true
   },
   {
@@ -369,7 +369,7 @@
      "value": "7"
     }
    ],
-   "destination": "/products/foam-mattress.html",
+   "destination": "/foam-mattress.html",
    "permanent": true
   },
   {
@@ -381,7 +381,7 @@
      "value": "7"
     }
    ],
-   "destination": "/nl/producten/schuimmatras.html",
+   "destination": "/nl-schuimmatras.html",
    "permanent": true
   },
   {
@@ -393,7 +393,7 @@
      "value": "7"
     }
    ],
-   "destination": "/fr/produits/matelas-mousse.html",
+   "destination": "/fr-matelas-mousse.html",
    "permanent": true
   },
   {
@@ -405,7 +405,7 @@
      "value": "27"
     }
    ],
-   "destination": "/products/luxury-foam-mattress.html",
+   "destination": "/luxury-foam-mattress.html",
    "permanent": true
   },
   {
@@ -417,7 +417,7 @@
      "value": "27"
     }
    ],
-   "destination": "/nl/producten/luxe-schuimmatras.html",
+   "destination": "/nl-luxe-schuimmatras.html",
    "permanent": true
   },
   {
@@ -429,7 +429,7 @@
      "value": "27"
     }
    ],
-   "destination": "/fr/produits/matelas-mousse-luxe.html",
+   "destination": "/fr-matelas-mousse-luxe.html",
    "permanent": true
   },
   {
@@ -441,7 +441,7 @@
      "value": "8"
     }
    ],
-   "destination": "/products/3-seater-sofa-bed-storage.html",
+   "destination": "/3-seater-sofa-bed-storage.html",
    "permanent": true
   },
   {
@@ -453,7 +453,7 @@
      "value": "8"
     }
    ],
-   "destination": "/nl/producten/slaapbank-3-zit-opbergruimte.html",
+   "destination": "/nl-slaapbank-3-zit-opbergruimte.html",
    "permanent": true
   },
   {
@@ -465,7 +465,7 @@
      "value": "8"
     }
    ],
-   "destination": "/fr/produits/canape-lit-3-places-coffre.html",
+   "destination": "/fr-canape-lit-3-places-coffre.html",
    "permanent": true
   },
   {
@@ -477,7 +477,7 @@
      "value": "9"
     }
    ],
-   "destination": "/products/7-seater-corner-sofa.html",
+   "destination": "/7-seater-corner-sofa.html",
    "permanent": true
   },
   {
@@ -489,7 +489,7 @@
      "value": "9"
     }
    ],
-   "destination": "/nl/producten/hoekzetel-7-zit.html",
+   "destination": "/nl-hoekzetel-7-zit.html",
    "permanent": true
   },
   {
@@ -501,7 +501,7 @@
      "value": "9"
     }
    ],
-   "destination": "/fr/produits/canape-angle-7-places.html",
+   "destination": "/fr-canape-angle-7-places.html",
    "permanent": true
   },
   {
@@ -513,7 +513,7 @@
      "value": "22"
     }
    ],
-   "destination": "/products/3-seater-sofa-gold-legs.html",
+   "destination": "/3-seater-sofa-gold-legs.html",
    "permanent": true
   },
   {
@@ -525,7 +525,7 @@
      "value": "22"
     }
    ],
-   "destination": "/nl/producten/3-zit-zetel-gouden-poten.html",
+   "destination": "/nl-3-zit-zetel-gouden-poten.html",
    "permanent": true
   },
   {
@@ -537,7 +537,7 @@
      "value": "22"
     }
    ],
-   "destination": "/fr/produits/canape-3-places-pieds-dores.html",
+   "destination": "/fr-canape-3-places-pieds-dores.html",
    "permanent": true
   },
   {
@@ -549,7 +549,7 @@
      "value": "23"
     }
    ],
-   "destination": "/products/velvet-sofa-bed.html",
+   "destination": "/velvet-sofa-bed.html",
    "permanent": true
   },
   {
@@ -561,7 +561,7 @@
      "value": "23"
     }
    ],
-   "destination": "/nl/producten/fluwelen-slaapbank.html",
+   "destination": "/nl-fluwelen-slaapbank.html",
    "permanent": true
   },
   {
@@ -573,7 +573,7 @@
      "value": "23"
     }
    ],
-   "destination": "/fr/produits/canape-lit-velours.html",
+   "destination": "/fr-canape-lit-velours.html",
    "permanent": true
   },
   {
@@ -585,7 +585,7 @@
      "value": "24"
     }
    ],
-   "destination": "/products/3-seater-sofa-greek-key.html",
+   "destination": "/3-seater-sofa-greek-key.html",
    "permanent": true
   },
   {
@@ -597,7 +597,7 @@
      "value": "24"
     }
    ],
-   "destination": "/nl/producten/3-zit-zetel-grieks-motief.html",
+   "destination": "/nl-3-zit-zetel-grieks-motief.html",
    "permanent": true
   },
   {
@@ -609,7 +609,7 @@
      "value": "24"
     }
    ],
-   "destination": "/fr/produits/canape-3-places-motif-grec.html",
+   "destination": "/fr-canape-3-places-motif-grec.html",
    "permanent": true
   },
   {
@@ -621,7 +621,7 @@
      "value": "10"
     }
    ],
-   "destination": "/products/dining-set-printed-glass.html",
+   "destination": "/dining-set-printed-glass.html",
    "permanent": true
   },
   {
@@ -633,7 +633,7 @@
      "value": "10"
     }
    ],
-   "destination": "/nl/producten/eethoek-bedrukt-glas.html",
+   "destination": "/nl-eethoek-bedrukt-glas.html",
    "permanent": true
   },
   {
@@ -645,7 +645,7 @@
      "value": "10"
     }
    ],
-   "destination": "/fr/produits/table-a-manger-verre-imprime.html",
+   "destination": "/fr-table-a-manger-verre-imprime.html",
    "permanent": true
   },
   {
@@ -657,7 +657,7 @@
      "value": "17"
     }
    ],
-   "destination": "/products/dining-set-printed-glass.html",
+   "destination": "/dining-set-printed-glass.html",
    "permanent": true
   },
   {
@@ -669,7 +669,7 @@
      "value": "17"
     }
    ],
-   "destination": "/nl/producten/eethoek-bedrukt-glas.html",
+   "destination": "/nl-eethoek-bedrukt-glas.html",
    "permanent": true
   },
   {
@@ -681,7 +681,7 @@
      "value": "17"
     }
    ],
-   "destination": "/fr/produits/table-a-manger-verre-imprime.html",
+   "destination": "/fr-table-a-manger-verre-imprime.html",
    "permanent": true
   },
   {
@@ -693,7 +693,7 @@
      "value": "19"
     }
    ],
-   "destination": "/products/dining-set-printed-glass.html",
+   "destination": "/dining-set-printed-glass.html",
    "permanent": true
   },
   {
@@ -705,7 +705,7 @@
      "value": "19"
     }
    ],
-   "destination": "/nl/producten/eethoek-bedrukt-glas.html",
+   "destination": "/nl-eethoek-bedrukt-glas.html",
    "permanent": true
   },
   {
@@ -717,7 +717,7 @@
      "value": "19"
     }
    ],
-   "destination": "/fr/produits/table-a-manger-verre-imprime.html",
+   "destination": "/fr-table-a-manger-verre-imprime.html",
    "permanent": true
   },
   {
@@ -729,7 +729,7 @@
      "value": "20"
     }
    ],
-   "destination": "/products/dining-set-printed-glass.html",
+   "destination": "/dining-set-printed-glass.html",
    "permanent": true
   },
   {
@@ -741,7 +741,7 @@
      "value": "20"
     }
    ],
-   "destination": "/nl/producten/eethoek-bedrukt-glas.html",
+   "destination": "/nl-eethoek-bedrukt-glas.html",
    "permanent": true
   },
   {
@@ -753,7 +753,7 @@
      "value": "20"
     }
    ],
-   "destination": "/fr/produits/table-a-manger-verre-imprime.html",
+   "destination": "/fr-table-a-manger-verre-imprime.html",
    "permanent": true
   },
   {
@@ -765,7 +765,7 @@
      "value": "21"
     }
    ],
-   "destination": "/products/dining-set-printed-glass.html",
+   "destination": "/dining-set-printed-glass.html",
    "permanent": true
   },
   {
@@ -777,7 +777,7 @@
      "value": "21"
     }
    ],
-   "destination": "/nl/producten/eethoek-bedrukt-glas.html",
+   "destination": "/nl-eethoek-bedrukt-glas.html",
    "permanent": true
   },
   {
@@ -789,7 +789,7 @@
      "value": "21"
     }
    ],
-   "destination": "/fr/produits/table-a-manger-verre-imprime.html",
+   "destination": "/fr-table-a-manger-verre-imprime.html",
    "permanent": true
   },
   {
@@ -801,7 +801,7 @@
      "value": "11"
     }
    ],
-   "destination": "/products/extendable-dining-set-black.html",
+   "destination": "/extendable-dining-set-black.html",
    "permanent": true
   },
   {
@@ -813,7 +813,7 @@
      "value": "11"
     }
    ],
-   "destination": "/nl/producten/uitschuifbare-eethoek-zwart.html",
+   "destination": "/nl-uitschuifbare-eethoek-zwart.html",
    "permanent": true
   },
   {
@@ -825,7 +825,7 @@
      "value": "11"
     }
    ],
-   "destination": "/fr/produits/table-extensible-noire.html",
+   "destination": "/fr-table-extensible-noire.html",
    "permanent": true
   },
   {
@@ -837,7 +837,7 @@
      "value": "12"
     }
    ],
-   "destination": "/products/3-door-wardrobe-mirror.html",
+   "destination": "/3-door-wardrobe-mirror.html",
    "permanent": true
   },
   {
@@ -849,7 +849,7 @@
      "value": "12"
     }
    ],
-   "destination": "/nl/producten/3-deurs-kleerkast-spiegel.html",
+   "destination": "/nl-3-deurs-kleerkast-spiegel.html",
    "permanent": true
   },
   {
@@ -861,7 +861,7 @@
      "value": "12"
     }
    ],
-   "destination": "/fr/produits/armoire-3-portes-miroir.html",
+   "destination": "/fr-armoire-3-portes-miroir.html",
    "permanent": true
   },
   {
@@ -873,7 +873,7 @@
      "value": "13"
     }
    ],
-   "destination": "/products/sliding-door-wardrobe.html",
+   "destination": "/sliding-door-wardrobe.html",
    "permanent": true
   },
   {
@@ -885,7 +885,7 @@
      "value": "13"
     }
    ],
-   "destination": "/nl/producten/kleerkast-schuifdeuren.html",
+   "destination": "/nl-kleerkast-schuifdeuren.html",
    "permanent": true
   },
   {
@@ -897,7 +897,7 @@
      "value": "13"
     }
    ],
-   "destination": "/fr/produits/armoire-portes-coulissantes.html",
+   "destination": "/fr-armoire-portes-coulissantes.html",
    "permanent": true
   },
   {
@@ -976,28 +976,58 @@
    "permanent": true
   },
   {
+   "source": "/nl",
+   "destination": "/nl.html",
+   "permanent": true
+  },
+  {
+   "source": "/nl/",
+   "destination": "/nl.html",
+   "permanent": true
+  },
+  {
    "source": "/nl/index.html",
-   "destination": "/nl/",
+   "destination": "/nl.html",
+   "permanent": true
+  },
+  {
+   "source": "/nl/detail.html",
+   "destination": "/nl-bedden.html",
+   "permanent": true
+  },
+  {
+   "source": "/fr",
+   "destination": "/fr.html",
+   "permanent": true
+  },
+  {
+   "source": "/fr/",
+   "destination": "/fr.html",
    "permanent": true
   },
   {
    "source": "/fr/index.html",
-   "destination": "/fr/",
+   "destination": "/fr.html",
+   "permanent": true
+  },
+  {
+   "source": "/fr/detail.html",
+   "destination": "/fr-lits.html",
    "permanent": true
   },
   {
    "source": "/blog/divan-bed-belgie.html",
-   "destination": "/nl/producten/divanbed-met-matras.html",
+   "destination": "/nl-divanbed-met-matras.html",
    "permanent": true
   },
   {
    "source": "/blog/lit-divan-belgique.html",
-   "destination": "/fr/produits/lit-divan-avec-matelas.html",
+   "destination": "/fr-lit-divan-avec-matelas.html",
    "permanent": true
   },
   {
    "source": "/blog/divan-beds-belgium-guide.html",
-   "destination": "/products/divan-bed-with-mattress.html",
+   "destination": "/divan-bed-with-mattress.html",
    "permanent": true
   },
   {
@@ -1007,13 +1037,58 @@
   },
   {
    "source": "/blog/statement-headboard-beds-belgium-2026.html",
-   "destination": "/products/ambassador-bed-high-headboard.html",
+   "destination": "/ambassador-bed-high-headboard.html",
+   "permanent": true
+  },
+  {
+   "source": "/products/:f",
+   "destination": "/:f",
+   "permanent": true
+  },
+  {
+   "source": "/blog/:f",
+   "destination": "/:f",
+   "permanent": true
+  },
+  {
+   "source": "/assets/:f",
+   "destination": "/:f",
+   "permanent": true
+  },
+  {
+   "source": "/nl/producten/:f",
+   "destination": "/nl-:f",
+   "permanent": true
+  },
+  {
+   "source": "/nl/blog/:f",
+   "destination": "/nl-:f",
+   "permanent": true
+  },
+  {
+   "source": "/nl/:f",
+   "destination": "/nl-:f",
+   "permanent": true
+  },
+  {
+   "source": "/fr/produits/:f",
+   "destination": "/fr-:f",
+   "permanent": true
+  },
+  {
+   "source": "/fr/blog/:f",
+   "destination": "/fr-:f",
+   "permanent": true
+  },
+  {
+   "source": "/fr/:f",
+   "destination": "/fr-:f",
    "permanent": true
   }
  ],
  "headers": [
   {
-   "source": "/assets/(.*).woff2",
+   "source": "/(.*).woff2",
    "headers": [
     {
      "key": "Cache-Control",
