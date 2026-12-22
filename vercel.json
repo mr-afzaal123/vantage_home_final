@@ -117,7 +117,7 @@
      "value": "3"
     }
    ],
-   "destination": "/products/sleigh-bed-hilton.html",
+   "destination": "/products/sleigh-bed.html",
    "permanent": true
   },
   {
@@ -129,7 +129,7 @@
      "value": "3"
     }
    ],
-   "destination": "/nl/producten/sleebed-hilton.html",
+   "destination": "/nl/producten/sleebed.html",
    "permanent": true
   },
   {
@@ -141,7 +141,7 @@
      "value": "3"
     }
    ],
-   "destination": "/fr/produits/lit-traineau-hilton.html",
+   "destination": "/fr/produits/lit-traineau.html",
    "permanent": true
   },
   {
@@ -153,7 +153,7 @@
      "value": "14"
     }
    ],
-   "destination": "/products/sleigh-bed-hilton.html",
+   "destination": "/products/hilton-bed.html",
    "permanent": true
   },
   {
@@ -165,7 +165,7 @@
      "value": "14"
     }
    ],
-   "destination": "/nl/producten/sleebed-hilton.html",
+   "destination": "/nl/producten/bed-hilton.html",
    "permanent": true
   },
   {
@@ -177,7 +177,7 @@
      "value": "14"
     }
    ],
-   "destination": "/fr/produits/lit-traineau-hilton.html",
+   "destination": "/fr/produits/lit-hilton.html",
    "permanent": true
   },
   {
