@@ -1,17 +1,4 @@
-# Vantage Home – robots.txt
 User-agent: *
 Allow: /
 
-# Block transactional pages (no SEO value)
-Disallow: /cart.html
-Disallow: /checkout.html
-
-
-# Allow all crawlers full access to assets
-Allow: /home.css
-Allow: /home.js
-Allow: /logo.PNG
-Allow: /products.json
-
-# Sitemap location
 Sitemap: https://www.vantagehome1.com/sitemap.xml
